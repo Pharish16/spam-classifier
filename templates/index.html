@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Classifier</title>
+</head>
+<body>
+    <h2>Email Spam Classifier</h2>
+
+    <form action="/predict" method="post">
+        <textarea name="message" rows="5" cols="40" placeholder="Enter email text"></textarea><br><br>
+        <button type="submit">Check</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
